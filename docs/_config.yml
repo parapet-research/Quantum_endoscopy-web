@@ -32,10 +32,10 @@ project:
 
   links:
     # TODO: uncomment and add the link once the paper is online.
-    # - label: "Paper"
-    #   url: "https://..."
-    #   icon: "paper"
-    #   primary: true
+    - label: "Paper"
+      url: "https://parapet-research.github.io/Quantum_endoscopy-web/assets/paper.pdf"
+      icon: "paper"
+      primary: true
     # TODO: uncomment once the code is public.
     # - label: "Code"
     #   url: "https://github.com/parapet-research/..."
