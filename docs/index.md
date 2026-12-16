@@ -61,12 +61,6 @@ categories it is most likely to confuse. The quantum features and the prototype
 loss target intra-class variance: they pull every image of a class toward one
 compact region of the embedding space.
 
-#{% include figure.html
- #  src="figures/overview.jpg"
- #  alt="Framework overview. (a) An endoscopy image passes through ResNet-50, Inception-V3 and ViT to give stacked feature vectors. (b) The features become nodes of an inter-class similarity graph. (c) Each node feature #is extended with a quantum feature embedding. (d) After a GCN, class prototypes are learned, shown as a t-SNE plot of clusters with prototype markers."
-#   caption="**Overview.** (a) Multi-modal, multi-resolution feature extraction. (b) Inter-class similarity graph. (c) Quantum-enhanced node features. (d) Prototype-based classification."
-#   width="text" %}
-
 ### Multi-resolution, multi-modal features {#features}
 
 Different CNNs pick up different fine-grained patterns, and a Vision Transformer
