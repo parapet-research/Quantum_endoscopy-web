@@ -10,7 +10,7 @@ description: "A hybrid quantum-classical gated graph network with learned Gaussi
 # https://parapet-research.github.io/quantum-endoscopy-web/ needs
 # baseurl: "/quantum-endoscopy-web"
 url: "https://parapet-research.github.io"
-baseurl: "/quantum-endoscopy-web"
+baseurl: "//Quantum_endoscopy-web"
 
 social_preview: "figures/social-preview.jpg"
 
