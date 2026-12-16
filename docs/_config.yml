@@ -60,15 +60,12 @@ project:
 
   # TODO: replace booktitle with the venue and check the year once accepted.
   bibtex: |
-    @inproceedings{dissanayake2026generalizable,
-      title     = {Generalizable Endoscopic Image Classification via Prototype
-                   Guided Hybrid Quantum-Classical Gated Graph Neural Networks},
-      author    = {Dissanayake, Nethmi and Fernando, Tharindu and Gammulle,
-                   Harshala and Denman, Simon and Sridharan, Sridha and
-                   Fookes, Clinton},
-      booktitle = {VENUE},
-      year      = {2026}
+    @inproceedings{dissanayakegeneralizable,
+      title={Generalizable Endoscopic Image Classification via Prototype Guided Hybrid Quantum-Classical Gated Graph Neural Networks},
+      author={Dissanayake, Nethmi and Fernando, Tharindu and Gammulle, Harshala and Denman, Simon and Sridharan, Sridha and Fookes, Clinton},
+      booktitle={2nd International Workshop on Biomedical Image and Signal Computing for Unbiasedness, Interpretability, and Trustworthiness}
     }
+    
 
   acknowledgements: "This research was supported by the Queensland Government Department of Environment, Tourism, Science and Innovation through the Quantum and Advanced Technologies Talent Building Program."
 
