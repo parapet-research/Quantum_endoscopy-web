@@ -1,0 +1,53 @@
+# =============================================================================
+#  AUTHORS
+# =============================================================================
+#  Photos: drop square images in assets/images/authors/ and set `photo:` to the
+#  filename. Any author without one gets a circle with their initials instead.
+#
+#  Set `show_photos: false` for the compact text-only author line with numbered
+#  affiliation superscripts.
+#
+#  TODO: add personal page URLs as you gather them.
+# =============================================================================
+
+show_photos: false
+
+equal_note: "Equal contribution"
+
+list:
+  - name: "Nethmi Dissanayake"
+    url: ""
+    photo: ""
+    affil: [qut]
+
+  - name: "Tharindu Fernando"
+    url: ""
+    photo: ""
+    affil: [qut]
+
+  - name: "Harshala Gammulle"
+    url: ""
+    photo: ""
+    affil: [qut]
+
+  - name: "Simon Denman"
+    url: ""
+    photo: ""
+    affil: [qut]
+
+  - name: "Sridha Sridharan"
+    url: ""
+    photo: ""
+    affil: [qut]
+
+  - name: "Clinton Fookes"
+    url: ""
+    photo: ""
+    affil: [qut]
+
+affiliations:
+  qut:
+    name: "SAIVT, Queensland University of Technology"
+    url: "https://www.qut.edu.au/research/saivt"
+
+logos: []

@@ -1,0 +1,99 @@
+# =============================================================================
+#  PROJECT PAGE CONFIG
+# =============================================================================
+
+# --- Site basics -------------------------------------------------------------
+title: "Generalizable Endoscopic Image Classification via Prototype Guided Hybrid Quantum-Classical Gated Graph Neural Networks"
+description: "A hybrid quantum-classical gated graph network with learned Gaussian class prototypes for endoscopic image classification, reaching 83.80%, 92.39% and 99.37% accuracy on GastroVision, GastroEndoNet and Kvasir-Capsule."
+
+# TODO: set baseurl to the repository name once it exists, e.g. the page at
+# https://parapet-research.github.io/quantum-endoscopy-web/ needs
+# baseurl: "/quantum-endoscopy-web"
+url: "https://parapet-research.github.io"
+baseurl: "/quantum-endoscopy-web"
+
+social_preview: "figures/social-preview.jpg"
+
+
+# --- Features ----------------------------------------------------------------
+math: true
+google_analytics: ""
+
+
+# --- The page itself ---------------------------------------------------------
+project:
+
+  # TODO: conference or journal and year, e.g. "MICCAI 2026", or "Preprint".
+  venue: ""
+
+  title: "Prototype-Guided Endoscopic Classification"
+
+  tagline: "We introduce a hybrid quantum-classical gated graph network that links visually similar disease classes in a graph, enriches every class with a compact 5-qubit circuit, and classifies against learned Gaussian prototypes. By tackling inter-class similarity and intra-class variance together, it sets a new state of the art on GastroVision, GastroEndoNet and Kvasir-Capsule."
+
+  links:
+    # TODO: uncomment and add the link once the paper is online.
+    # - label: "Paper"
+    #   url: "https://..."
+    #   icon: "paper"
+    #   primary: true
+    # TODO: uncomment once the code is public.
+    # - label: "Code"
+    #   url: "https://github.com/parapet-research/..."
+    #   icon: "github"
+    - label: "BibTeX"
+      url: "#bibtex"
+      icon: "quote"
+
+  nav:
+    - { label: "Overview",  id: "overview" }
+    - { label: "Method",    id: "method" }
+    - { label: "Results",   id: "results" }
+    - { label: "Ablations", id: "ablations" }
+    - { label: "BibTeX",    id: "bibtex" }
+
+  # Teaser under the title: a short muted, looping, autoplaying video.
+  teaser:
+    src: "figures/teaser.mp4"
+    poster: "figures/teaser-poster.jpg"
+    alt: "An animated walkthrough of the method. An endoscopic image is passed through ResNet-50, Inception-V3 and ViT-L/16, giving eight feature views that are projected into one node per disease class. The class nodes form a graph that links the classes that look most alike. A cross-attention relation between two classes is encoded into a 5-qubit variational circuit, and its measurements are added to the node features. Finally, each class node is compared with a learned Gaussian prototype, the closest class is predicted, and the results on three benchmarks are shown."
+    caption: ""
+
+  # TODO: replace booktitle with the venue and check the year once accepted.
+  bibtex: |
+    @inproceedings{dissanayake2026generalizable,
+      title     = {Generalizable Endoscopic Image Classification via Prototype
+                   Guided Hybrid Quantum-Classical Gated Graph Neural Networks},
+      author    = {Dissanayake, Nethmi and Fernando, Tharindu and Gammulle,
+                   Harshala and Denman, Simon and Sridharan, Sridha and
+                   Fookes, Clinton},
+      booktitle = {VENUE},
+      year      = {2026}
+    }
+
+  acknowledgements: "This research was supported by the Queensland Government Department of Environment, Tourism, Science and Innovation through the Quantum and Advanced Technologies Talent Building Program."
+
+  footer:
+    template_credit: false
+
+
+# --- Jekyll internals (safe to ignore) ---------------------------------------
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  math_engine: null
+  syntax_highlighter: rouge
+
+exclude:
+  - README.md
+  - GUIDE.md
+  - GUIDE.pdf
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .jekyll-cache
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: "project" }
