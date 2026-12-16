@@ -631,6 +631,9 @@ hr {
     margin-top: 0;
     margin-bottom: 0;
     padding-top: var(--section-gap);
+    /* Long single words would otherwise overflow into the text column. */
+    hyphens: auto;
+    overflow-wrap: break-word;
   }
   .prose > h2 + * { padding-top: var(--section-gap); }
 
@@ -893,6 +896,11 @@ hr {
     padding-right: var(--head-gap);
     font-size: clamp(1.375rem, 1.05rem + .8vw, 1.75rem);
     margin-bottom: 0;
+    /* A long single word is wider than --head-col: break it rather than let
+       it run into the text column. "Acknowledgements" carries a soft hyphen
+       (&shy;) in bibtex.html, so it breaks cleanly in every browser. */
+    hyphens: auto;
+    overflow-wrap: break-word;
   }
 }
 
